@@ -1,0 +1,15 @@
+{
+    "@@locale": "en",
+    "postsAppBarTitle": "Posts",
+    "@postsAppBarTitle": {
+        "description": "Text shown in the AppBar of the Posts Page"
+    },
+    "postsErrorMessage": "Something went wrong. Please try again.",
+    "@postsErrorMessage": {
+        "description": "Error message shown when posts fail to load"
+    },
+    "postsEmptyMessage": "No posts found.",
+    "@postsEmptyMessage": {
+        "description": "Message shown when no posts are available"
+    }
+}

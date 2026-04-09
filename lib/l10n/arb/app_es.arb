@@ -1,0 +1,15 @@
+{
+    "@@locale": "es",
+    "postsAppBarTitle": "Publicaciones",
+    "@postsAppBarTitle": {
+        "description": "Texto mostrado en la AppBar de la página de publicaciones"
+    },
+    "postsErrorMessage": "Algo salió mal. Por favor intenta de nuevo.",
+    "@postsErrorMessage": {
+        "description": "Mensaje de error cuando las publicaciones fallan al cargar"
+    },
+    "postsEmptyMessage": "No se encontraron publicaciones.",
+    "@postsEmptyMessage": {
+        "description": "Mensaje cuando no hay publicaciones disponibles"
+    }
+}
